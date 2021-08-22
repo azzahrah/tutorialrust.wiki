@@ -7,7 +7,7 @@ fun main(){
    println!("Helo World");
 }
 ```
-contoh diatas adalah contoh program rust, sekilas mirip bahasa pemrograman c dan c++, untuk mendefinisikan function cukup dengan mengetikkan keyword **fun** kemudian diikuti dengan nama fungsi
+diatas adalah contoh program rust, sekilas mirip bahasa pemrograman c dan c++, untuk mendefinisikan function cukup dengan mengetikkan keyword **fun** kemudian diikuti dengan nama fungsi
 
 
 # Mendefinisikan variabel
