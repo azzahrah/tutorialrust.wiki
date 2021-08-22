@@ -13,7 +13,7 @@ pada baris pertama melakukan import library std::io pada contoh diatas library i
 pada bari kedua, membuat function dengan keyword **fun** kemudian diikuti dengan nama fungsi 
 
 
-# Mendefinisikan variabel
+ Mendefinisikan variabel
 variabel dirust bisa bersifat bisa diubah dan tidak, silahkan lihat contoh dibawah ini
 
 ```
@@ -25,20 +25,23 @@ variabel dirust bisa bersifat bisa diubah dan tidak, silahkan lihat contoh dibaw
 #Type variable
 
 **String**
-```
 let keterangan=String::new();
 ```
 mendefinisikan string di rus dengan memangil String::new();
 
 ** Angka **
+
 ```
 let umur =u32;
+
 ```
 
 Secara default variabel dirust bersifat **immutable** (Tidak bisa diubah), ini adalah salah satu metode pengamanan terkait dengan
 akses data secara bersamaan, anda akan paham jika sudah masuk ke bagian thread di rust
 
 #Mencoba untuk mengubah variabel immutable
+
+
 ```
 fn main() {
     println!("Hello, world!");
@@ -46,9 +49,6 @@ fn main() {
     println!("Nilai x = {}",x);
     x=20;
     println!("Nilai x setelah diubah = {}",x);
-    
-
 }
-
 ```
 
