@@ -40,3 +40,14 @@ fun main(){
   let sukses=false;
 }
 ```
+
+# data type Tupl
+
+data type tupl adalah tipe data group, yang memungkinan menyimpan berbagaimacam data type dalam satu variable
+
+```
+fun main(){
+    let group:(u32,f64,bool)=(10,20.5,true);
+    println!("u32={}, f64={}, bool={}",group.0,gropu.1,group2);
+}
+```
