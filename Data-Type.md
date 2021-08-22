@@ -20,3 +20,14 @@ Length	Signed	Unsigned
 128-bit	i128	u128
 arch	isize	usize
 ```
+
+# data type float
+
+rust memiliki 2 data type float, yang kin f32 dan f64 secara
+
+```
+fun main(){
+  let angka:f32=100.0;
+  let nomor:f64=900.00; 
+}
+```
