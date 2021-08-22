@@ -21,3 +21,20 @@ variabel dirust bisa bersifat bisa diubah dan tidak, silahkan lihat contoh dibaw
    variabel nama tidak bisa diubah
 2. let mut alamat=String::new();
   bariabel alamat bisa diubah karena ditambahi keyword mut setelah keyword let
+
+#Type variable
+
+**String**
+```
+let keterangan=String::new();
+```
+mendefinisikan string di rus dengan memangil String::new();
+
+** Angka **
+```
+let umur =u32;
+```
+
+Secara default variabel dirust bersifat **immutable** (Tidak bisa diubah), ini adalah salah satu metode pengamanan terkait dengan
+akses data secara bersamaan, anda akan paham jika sudah masuk ke bagian thread di rust
+
