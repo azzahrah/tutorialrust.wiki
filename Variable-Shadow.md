@@ -1,4 +1,4 @@
-variable shadow adalah memungkinkan mendeklarasikan variable lebih dari satu kali dengan nama yang sama, mari lihat contoh dibawah ini
+variable shadow adalah mendeklarasikan variable lebih dari satu kali dengan nama yang sama, mari lihat contoh dibawah ini
 
 ```
 fun main(){
