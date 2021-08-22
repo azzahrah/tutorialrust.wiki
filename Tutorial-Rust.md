@@ -2,12 +2,15 @@ Selamat datang di tutorial bahasa pemrograman Rust
 # Struktur program
 
 ```
-use std:io;
+use std::io;
 fun main(){
    println!("Helo World");
 }
 ```
-diatas adalah contoh program rust, sekilas mirip bahasa pemrograman c dan c++, untuk mendefinisikan function cukup dengan mengetikkan keyword **fun** kemudian diikuti dengan nama fungsi
+diatas adalah contoh program rust, sekilas mirip bahasa pemrograman c dan c++, 
+**Penjelasan**
+pada baris pertama melakukan import library std::io pada contoh diatas library ini digunakan untuk mencetak text berupa println!("Helo World");
+pada bari kedua, membuat function dengan keyword **fun** kemudian diikuti dengan nama fungsi 
 
 
 # Mendefinisikan variabel
