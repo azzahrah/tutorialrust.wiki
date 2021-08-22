@@ -38,3 +38,17 @@ let umur =u32;
 Secara default variabel dirust bersifat **immutable** (Tidak bisa diubah), ini adalah salah satu metode pengamanan terkait dengan
 akses data secara bersamaan, anda akan paham jika sudah masuk ke bagian thread di rust
 
+#Mencoba untuk mengubah variabel immutable
+```
+fn main() {
+    println!("Hello, world!");
+    let =10;
+    println!("Nilai x = {}",x);
+    x=20;
+    println!("Nilai x setelah diubah = {}",x);
+    
+
+}
+
+```
+
