@@ -8,7 +8,7 @@ fun main(){
 }
 ```
 
-# data type scalar
+# <span style="color:blue">data type *scalar* </span>.
 
 **type integer **
 ```
