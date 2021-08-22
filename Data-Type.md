@@ -31,3 +31,12 @@ fun main(){
   let nomor:f64=900.00; 
 }
 ```
+
+# data type boolean
+
+```
+fun main(){
+  let sukses:bool=true;
+  let sukses=false;
+}
+```
