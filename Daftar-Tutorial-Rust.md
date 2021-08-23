@@ -1,0 +1,1 @@
+[Tutorial VIdeo](https://egghead.io/lessons/rust-handle-errors-with-unwrap-in-rust)
