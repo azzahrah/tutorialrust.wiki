@@ -21,3 +21,6 @@ Isu tentang serialize
 
 Interest untuk dipelajari
 [Interest untuk dipelajari](https://github.com/activej/activej/issues/52)
+
+
+[Components](https://github.com/activej/activej/issues/38)
