@@ -32,3 +32,7 @@ Custering
 [Issue](https://github.com/activej/activej/issues/27)
 
 https://github.com/real-logic/aeron
+
+Java Authentication and authorization
+
+https://github.com/activej/activej/issues/6
