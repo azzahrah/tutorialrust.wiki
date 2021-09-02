@@ -16,3 +16,5 @@ Isu tentang serialize
 [HotWired](https://hotwired.dev/)
 
 [RPC](https://github.com/activej/activej/issues/78)
+
+[Serialize Optional](https://github.com/activej/activej/issues/54)
