@@ -34,5 +34,7 @@ Custering
 https://github.com/real-logic/aeron
 
 Java Authentication and authorization
+
+https://github.com/supertokens/supertokens-core
 http://www.pac4j.org/
 https://github.com/activej/activej/issues/6
