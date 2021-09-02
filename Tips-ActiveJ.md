@@ -4,3 +4,6 @@
 Isu tentang serialize
 
 [Isu tentang serialize](https://github.com/activej/activej/issues/114)
+
+
+[Promise::MaxExt](https://github.com/activej/activej/issues/110)
