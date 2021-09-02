@@ -18,3 +18,6 @@ Isu tentang serialize
 [RPC](https://github.com/activej/activej/issues/78)
 
 [Serialize Optional](https://github.com/activej/activej/issues/54)
+
+Interest untuk dipelajari
+[Interest untuk dipelajari](https://github.com/activej/activej/issues/52)
