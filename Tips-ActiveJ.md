@@ -40,4 +40,6 @@ http://www.pac4j.org/
 https://github.com/activej/activej/issues/6
 
 
-[Contoh penggunaan BytebufPool](https://github.com/activej/activej/blob/v5.0-beta1/examples/core/bytebuf/src/main/java/ByteBufPoolExample.java)
+[Contoh penggunaan ByteBufPool](https://github.com/activej/activej/blob/v5.0-beta1/examples/core/bytebuf/src/main/java/ByteBufPoolExample.java)
+
+[Contoh Penggunaan ByteBufs](https://github.com/activej/activej/blob/v5.0-beta1/examples/core/bytebuf/src/main/java/ByteBufsExample.java)
