@@ -38,3 +38,6 @@ Java Authentication and authorization
 https://github.com/supertokens/supertokens-core
 http://www.pac4j.org/
 https://github.com/activej/activej/issues/6
+
+
+[Contoh penggunaan BytebufPool](https://github.com/activej/activej/blob/v5.0-beta1/examples/core/bytebuf/src/main/java/ByteBufPoolExample.java)
