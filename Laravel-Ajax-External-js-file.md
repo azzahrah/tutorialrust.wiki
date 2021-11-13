@@ -15,3 +15,30 @@ Improve this answer
 Follow
 edited Sep 1 '
 ```
+
+Alternative lain
+
+```
+<script>
+    window.Laravel.get_survey_details_url = "{{ url('/admin/dashboard/get-survey-details') }}";
+</script>
+```
+
+Kemudian gunakan
+
+```
+$.ajax({ 
+    url: window.Laravel.get_survey_details_url, 
+    method:"GET", 
+    data:"", 
+    success:function(data) { 
+        //console.log(data); 
+        var res = data.split('~~'); 
+        var dataarr = JSON.parse(res[0]); 
+        var dataarr2 = JSON.parse(res[1]); 
+        var dataarr4 = JSON.parse(res[3]); 
+        //console.log(dataarr); 
+    } 
+});
+
+```
