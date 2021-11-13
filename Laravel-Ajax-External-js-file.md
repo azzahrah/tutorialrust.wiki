@@ -42,3 +42,7 @@ $.ajax({
 });
 
 ```
+
+```
+https://www.edureka.co/community/66700/how-load-blade-php-content-into-view-via-ajax-jquery-laravel
+```
